@@ -1,2 +1,2 @@
 # kapstone
-The Digital Headquarters of KapStone, et. al.
+The digital headquarters of KapStone Digital,  KapStone Digital Associates (K*D*S), and KapStone Digital Meddia.
